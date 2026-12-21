@@ -17,7 +17,7 @@ After running, please see your binding code through the log pannel.&#xD;
   <Category>Downloaders:</Category>
   <WebUI>http://yuancheng.xunlei.com</WebUI>
   <TemplateURL/>
-  <Icon>http://yuancheng.xunlei.com/img/tutor/xlly.png</Icon>
+  <Icon>https://raw.githubusercontent.com/L1cardo/Unraid-Templates/main/images/xware-icon.png</Icon>
   <ExtraParams>--restart always</ExtraParams>
   <PostArgs/>
   <CPUset/>
